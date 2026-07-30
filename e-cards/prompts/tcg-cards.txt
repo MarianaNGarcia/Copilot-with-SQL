@@ -1,0 +1,25 @@
+create a script to create a table in MariaDB
+- the first table is a table to save a pokemon tcg cards
+- the second table is a table to save collections set 
+
+connect to table with foreing key
+
+first table: tbl_cards
+- id
+- hp
+- name
+- type
+- stage
+- info
+- attack
+- demage
+- weak
+- resistance
+- retreat
+- cardNumberCollection
+
+second table: tbl_collections
+- id
+- collectionSetName
+- release Date
+- totalCardsInCollection

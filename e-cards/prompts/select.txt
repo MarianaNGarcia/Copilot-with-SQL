@@ -1,0 +1,1 @@
+dado a view SELECT * FROM `vw_cards_info`, faça um select mas não faça um select *, faça chamando campo por campo
